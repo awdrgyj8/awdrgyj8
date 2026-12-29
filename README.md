@@ -70,18 +70,17 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 20 July 2023 - To: 27 December 2026
+From: 20 July 2023 - To: 28 December 2026
 
-Total Time: 1,304 hrs 33 mins
+Total Time: 1,310 hrs 27 mins
 
-TypeScript        233 hrs 44 mins       ████▒░░░░░░░░░░░░░░░░░░░░   17.23 %
-Markdown          206 hrs 8 mins        ███▓░░░░░░░░░░░░░░░░░░░░░   15.20 %
-Java              188 hrs 31 mins       ███▒░░░░░░░░░░░░░░░░░░░░░   13.90 %
-Vue               115 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 %
-Python            75 hrs 45 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.59 %
-Vue.js            71 hrs 26 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.27 %
-JavaScript        54 hrs 39 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 %
-Other             51 hrs 44 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 %
+TypeScript        233 hrs 44 mins       ████▒░░░░░░░░░░░░░░░░░░░░   17.12 %
+Markdown          209 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.34 %
+Java              188 hrs 31 mins       ███▒░░░░░░░░░░░░░░░░░░░░░   13.81 %
+Vue               116 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 %
+Python            75 hrs 45 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.55 %
+Vue.js            71 hrs 26 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.23 %
+Other             54 hrs 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 %
 ```
 
 <!--END_SECTION:waka-->
