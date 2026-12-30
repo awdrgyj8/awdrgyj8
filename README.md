@@ -10,7 +10,7 @@
 
 <br>
 
-🌍 Owner & Admin of [OriginCraft](https://origincraft.tw/), a thriving Minecraft server community.<br>
+🌍 Founder of [CosMeishi](https://cosmeishi.com/), a cosplay social platform<br>
 🔭 Exploring boundaries in **Full-Stack Development**, **Machine Learning**, and **AR/Mobile Apps**.
 
 <br>
